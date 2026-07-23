@@ -1,0 +1,4 @@
+interface:
+  display_name: "교육 결과보고 자동화"
+  short_description: "엑셀 기반 교육 결과보고서와 메일 초안을 생성합니다."
+  default_prompt: "Use $my-workflow-skill to create an education results report from my Excel file."
